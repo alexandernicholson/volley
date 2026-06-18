@@ -1,0 +1,8 @@
+# Rust build artifacts
+/target
+
+# Per-run output (JUnit XML, timings.json)
+/outputs
+
+# Local timing cache lives here; commit it deliberately if you want a shared one.
+/.volley

@@ -1,0 +1,22 @@
+[package]
+name = "volley"
+version = "0.1.0"
+edition = "2021"
+description = "Fast, self-optimizing parallel RSpec test runner: timing-cache LPT partitioning + work-stealing across processes."
+license = "MIT"
+repository = "https://github.com/alexandernicholson/volley"
+readme = "README.md"
+
+[[bin]]
+name = "volley"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+rusqlite = { version = "0.31", features = ["bundled"] }
+quick-xml = { version = "0.36", features = ["serialize"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = 2
